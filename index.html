@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sciencetopedia.com - Portal Belajar &amp; Ujian IPA</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; }
+    iframe { display: block; border: 0; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <iframe id="app" title="Sciencetopedia"
+          allow="camera; microphone; fullscreen; autoplay; clipboard-read; clipboard-write"
+          allowfullscreen></iframe>
+  <script>
+    // GANTI dengan URL web app kamu (yang berakhiran /exec)
+    var URL_APLIKASI = 'https://script.google.com/macros/s/AKfycbwjkz4NX0qovS-OVE5Kqfxo-TZ4bfnK8dygZcRFucdyZkvxz2uccs0wS22yjiQK9cT95w/exec';
+    // ?page=admin di alamat GitHub ikut diteruskan ke aplikasi
+    document.getElementById('app').src = URL_APLIKASI + location.search;
+  </script>
+</body>
+</html>
